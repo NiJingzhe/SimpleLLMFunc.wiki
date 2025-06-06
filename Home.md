@@ -5,5 +5,5 @@
 Welcome to the SimpleLLMFunc wiki!
 
 ## 快速开始
-[快速开始指南](./zh_CN/01-quickstart/index.md)
+[Doc Here](https://simplellmfunc.readthedocs.io/zh-cn/latest/)
 
